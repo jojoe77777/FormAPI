@@ -67,8 +67,6 @@ class CustomForm extends Form {
      */
     public function addLabel(string $text, ?string $label = null) : self {
         $this->addContent(["type" => "label", "text" => $text]);
-        $this->labelMap[] = $label ?? count($this->labelMap);
-        $this->validationMethods[] = static fn($v) => $v === null;
         return $this;
     }
 
