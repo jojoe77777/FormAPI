@@ -32,6 +32,13 @@ abstract class Form implements IForm{
         $player->sendForm($this);
     }
 
+    /**
+     * @param string $text
+     */
+     public function setSubmitButton(string $text) : void{
+       $this->data["submit"] = $text;
+     }
+
     public function getCallable() : ?callable {
         return $this->callable;
     }
